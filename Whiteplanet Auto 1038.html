@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Planet Auto Repairing LLC | Expert Car Repair & Maintenance in Dubai</title>
+  <meta name="description" content="White Planet Auto Repairing LLC – Trusted car repair & maintenance service in Al Qusais Industrial Area, Dubai. Expert mechanics, fair pricing, genuine parts. Call 0506526168." />
+  <meta name="keywords" content="car repair Dubai, auto repair Al Qusais, car maintenance Dubai, garage Dubai, White Planet Auto Repairing, AC repair car Dubai, suspension repair Dubai, car service Dubai" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="White Planet Auto Repairing LLC" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="White Planet Auto Repairing LLC | Dubai's Trusted Auto Garage" />
+  <meta property="og:description" content="Expert car repair & maintenance in Al Qusais, Dubai. Experienced mechanics, genuine parts, fair pricing. 4.1★ rated on Google." />
+  <meta property="og:type" content="business.business" />
+  <meta property="og:url" content="https://whiteplanetauto.ae" />
+  <meta property="og:image" content="https://picsum.photos/seed/autogarage/1200/630" />
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "White Planet Auto Repairing LLC",
+    "image": "https://picsum.photos/seed/autogarage/800/600",
+    "url": "https://whiteplanetauto.ae",
+    "telephone": "+9710506526168",
+    "priceRange": "$$",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "75"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Amman St., Al Qusais Industrial Area 3",
+      "addressLocality": "Dubai",
+      "postalCode": "48165",
+      "addressCountry": "AE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.2993,
+      "longitude": 55.3859
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "08:00","closes": "13:00"},
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "15:00","closes": "20:00"}
+    ],
+    "description": "Professional car repair and maintenance service in Al Qusais Industrial Area 3, Dubai. Specializing in AC repair, suspension, gear issues, and full car servicing with genuine parts."
+  }
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            neon: '#00E5FF',
+            neongreen: '#39FF14',
+            dark: '#080C10',
+            darkcard: '#0D1117',
+            darkborder: '#1C2333',
+            steel: '#8B9BB4',
+            accent: '#FF6B2B',
+          },
+          fontFamily: {
+            orbitron: ['Orbitron', 'sans-serif'],
+            rajdhani: ['Rajdhani', 'sans-serif'],
+            inter: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --neon: #00E5FF;
+      --accent: #FF6B2B;
+      --neongreen: #39FF14;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background-color: #080C10;
+      color: #E2E8F0;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #080C10; }
+    ::-webkit-scrollbar-thumb { background: var(--neon); border-radius: 3px; }
+
+    /* Keyframes */
+    @keyframes fade-in-up {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slide-in-left {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes slide-in-right {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon); }
+      50% { box-shadow: 0 0 25px var(--neon), 0 0 50px var(--neon), 0 0 70px var(--neon); }
+    }
+
+    @keyframes pulse-whatsapp {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+    }
+
+    @keyframes dot-pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+
+    @keyframes hero-float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes scan-line {
+      0% { top: -5%; }
+      100% { top: 105%; }
+    }
+
+    @keyframes neon-flicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { text-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon), 0 0 40px var(--neon); }
+      20%, 24%, 55% { text-shadow: none; }
+    }
+
+    @keyframes rotate-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Animated classes */
+    .animate-fade-up { animation: fade-in-up 0.7s ease forwards; }
+    .animate-slide-left { animation: slide-in-left 0.7s ease forwards; }
+    .animate-slide-right { animation: slide-in-right 0.7s ease forwards; }
+
+    .scroll-hidden {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .scroll-hidden.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .scroll-hidden-left {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .scroll-hidden-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .scroll-hidden-right {
+      opacity: 0;
+      transform: translateX(50px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .scroll-hidden-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Neon border */
+    .neon-border {
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      box-shadow: 0 0 15px rgba(0, 229, 255, 0.1), inset 0 0 15px rgba(0, 229, 255, 0.05);
+    }
+    .neon-border:hover {
+      border-color: rgba(0, 229, 255, 0.8);
+      box-shadow: 0 0 25px rgba(0, 229, 255, 0.3), inset 0 0 20px rgba(0, 229, 255, 0.1);
+    }
+
+    /* Glassmorphism */
+    .glass {
+      background: rgba(13, 17, 23, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    /* Nav glass */
+    .nav-glass {
+      background: rgba(8, 12, 16, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.15);
+    }
+
+    /* Hero grid overlay */
+    .grid-overlay {
+      background-image:
+        linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+
+    /* CTA Button */
+    .cta-btn {
+      background: linear-gradient(135deg, #00E5FF, #0080FF);
+      box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+      transition: all 0.3s ease;
+    }
+    .cta-btn:hover {
+      box-shadow: 0 0 40px rgba(0, 229, 255, 0.7);
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    /* Accent CTA */
+    .accent-btn {
+      background: linear-gradient(135deg, #FF6B2B, #FF3D00);
+      box-shadow: 0 0 20px rgba(255, 107, 43, 0.4);
+      transition: all 0.3s ease;
+    }
+    .accent-btn:hover {
+      box-shadow: 0 0 40px rgba(255, 107, 43, 0.7);
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    /* Pulsing neon CTA */
+    .pulse-neon { animation: pulse-glow 2.5s ease-in-out infinite; }
+
+    /* WhatsApp float */
+    .whatsapp-float {
+      animation: pulse-whatsapp 2s infinite;
+    }
+
+    /* Status dot */
+    .status-dot { animation: dot-pulse 2s ease-in-out infinite; }
+
+    /* Hero float */
+    .hero-float { animation: hero-float 4s ease-in-out infinite; }
+
+    /* Service card */
+    .service-card {
+      background: linear-gradient(145deg, #0D1117, #111827);
+      border: 1px solid rgba(0, 229, 255, 0.12);
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .service-card:hover {
+      border-color: rgba(0, 229, 255, 0.6);
+      box-shadow: 0 20px 50px rgba(0, 229, 255, 0.15), 0 0 0 1px rgba(0, 229, 255, 0.2);
+      transform: translateY(-8px);
+      background: linear-gradient(145deg, #0D1117, #0a1628);
+    }
+    .service-card:hover .service-icon {
+      color: var(--neon);
+      text-shadow: 0 0 20px var(--neon);
+    }
+
+    /* Review card */
+    .review-card {
+      background: linear-gradient(145deg, #0D1117, #111827);
+      border: 1px solid rgba(255, 107, 43, 0.15);
+      transition: all 0.3s ease;
+    }
+    .review-card:hover {
+      border-color: rgba(255, 107, 43, 0.5);
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(255, 107, 43, 0.1);
+    }
+
+    /* Input styles */
+    .form-input {
+      background: rgba(13, 17, 23, 0.8);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      color: #E2E8F0;
+      transition: all 0.3s ease;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: var(--neon);
+      box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+    }
+
+    /* Scan line effect on hero */
+    .scan-line {
+      position: absolute;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.6), transparent);
+      animation: scan-line 4s linear infinite;
+      pointer-events: none;
+    }
+
+    /* Stat number */
+    .stat-num {
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, var(--neon), #0080FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Logo text */
+    .logo-wp {
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #00E5FF, #ffffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Hour row hover */
+    .hour-row { transition: all 0.2s ease; }
+    .hour-row:hover { background: rgba(0, 229, 255, 0.05); padding-left: 12px; }
+
+    /* Divider line */
+    .neon-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--neon), transparent);
+    }
+
+    /* Map placeholder */
+    .map-placeholder {
+      background: linear-gradient(145deg, #0D1117, #111827);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    .map-grid {
+      background-image:
+        linear-gradient(rgba(0, 229, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.06) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+
+    /* Rotating gear icon */
+    .gear-rotate { animation: rotate-slow 8s linear infinite; }
+
+    /* Neon text */
+    .neon-text {
+      color: var(--neon);
+      text-shadow: 0 0 10px var(--neon), 0 0 20px rgba(0,229,255,0.5);
+    }
+
+    /* Section labels */
+    .section-label {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--neon);
+    }
+
+    /* Hero heading */
+    .hero-h1 {
+      font-family: 'Orbitron', sans-serif;
+      line-height: 1.1;
+    }
+
+    /* Stagger delays */
+    .delay-100 { transition-delay: 0.1s; }
+    .delay-200 { transition-delay: 0.2s; }
+    .delay-300 { transition-delay: 0.3s; }
+    .delay-400 { transition-delay: 0.4s; }
+    .delay-500 { transition-delay: 0.5s; }
+
+    /* Mobile nav */
+    #mobile-menu { transition: all 0.3s ease; }
+
+    /* Ping animation */
+    @keyframes ping-slow {
+      75%, 100% { transform: scale(1.8); opacity: 0; }
+    }
+    .ping-slow { animation: ping-slow 2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+  </style>
+</head>
+<body class="bg-dark text-slate-200">
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/9710506526168" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 z-50 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white text-3xl whatsapp-float hover:bg-green-400 hover:scale-110 transition-all duration-300 shadow-2xl">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header class="fixed top-0 left-0 right-0 z-40 nav-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="relative w-10 h-10 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-full border-2 border-neon opacity-60 group-hover:opacity-100 transition-opacity"></div>
+            <i class="fas fa-circle-nodes text-neon text-lg gear-rotate"></i>
+          </div>
+          <div>
+            <div class="logo-wp text-lg md:text-xl font-black tracking-tight leading-none">WHITE PLANET</div>
+            <div class="text-steel text-[9px] tracking-[0.25em] font-rajdhani uppercase">Auto Repairing LLC</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-steel hover:text-neon text-sm font-inter font-medium tracking-wide transition-colors duration-200">Services</a>
+          <a href="#reviews" class="text-steel hover:text-neon text-sm font-inter font-medium tracking-wide transition-colors duration-200">Reviews</a>
+          <a href="#about" class="text-steel hover:text-neon text-sm font-inter font-medium tracking-wide transition-colors duration-200">About</a>
+          <a href="#contact" class="text-steel hover:text-neon text-sm font-inter font-medium tracking-wide transition-colors duration-200">Contact</a>
+        </nav>
+
+        <!-- Status Badge + CTA -->
+        <div class="flex items-center gap-3">
+          <!-- Business Hours Badge -->
+          <div id="status-badge" class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full glass neon-border">
+            <span id="status-dot" class="w-2.5 h-2.5 rounded-full status-dot bg-gray-500"></span>
+            <span id="status-text" class="text-xs font-rajdhani font-semibold tracking-widest uppercase text-steel">Checking...</span>
+          </div>
+          <a href="tel:0506526168" class="hidden md:flex items-center gap-2 cta-btn text-dark font-rajdhani font-bold text-sm px-5 py-2.5 rounded-full">
+            <i class="fas fa-phone text-xs"></i> Call Now
+          </a>
+          <!-- Mobile hamburger -->
+          <button id="menu-toggle" class="md:hidden text-neon text-xl focus:outline-none" aria-label="Toggle menu">
+            <i class="fas fa-bars" id="hamburger-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden glass border-t border-darkborder px-4 pb-4">
+      <div class="flex items-center gap-2 py-3 border-b border-darkborder mb-3">
+        <span id="status-dot-mobile" class="w-2.5 h-2.5 rounded-full bg-gray-500 status-dot"></span>
+        <span id="status-text-mobile" class="text-xs font-rajdhani font-semibold tracking-widest uppercase text-steel">Checking...</span>
+      </div>
+      <nav class="flex flex-col gap-3">
+        <a href="#services" class="text-slate-300 hover:text-neon text-sm font-medium transition-colors" onclick="closeMobileMenu()">Services</a>
+        <a href="#reviews" class="text-slate-300 hover:text-neon text-sm font-medium transition-colors" onclick="closeMobileMenu()">Reviews</a>
+        <a href="#about" class="text-slate-300 hover:text-neon text-sm font-medium transition-colors" onclick="closeMobileMenu()">About</a>
+        <a href="#contact" class="text-slate-300 hover:text-neon text-sm font-medium transition-colors" onclick="closeMobileMenu()">Contact</a>
+        <a href="tel:0506526168" class="cta-btn text-dark font-rajdhani font-bold text-sm px-5 py-2.5 rounded-full text-center mt-1">
+          <i class="fas fa-phone mr-1"></i> 0506526168
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="relative min-h-screen flex items-center overflow-hidden pt-20">
+      <!-- Background -->
+      <div class="absolute inset-0">
+        <img src="https://picsum.photos/seed/autoshop2024/1600/900" alt="Auto repair workshop Dubai" class="w-full h-full object-cover opacity-15" />
+        <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-blue-950/30"></div>
+        <div class="absolute inset-0 grid-overlay"></div>
+        <div class="scan-line"></div>
+        <!-- Decorative circles -->
+        <div class="absolute top-1/4 right-1/4 w-96 h-96 rounded-full border border-neon/10 animate-pulse"></div>
+        <div class="absolute top-1/3 right-1/3 w-48 h-48 rounded-full border border-neon/5"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+          <!-- Left Content -->
+          <div class="animate-fade-up">
+            <div class="section-label mb-4 flex items-center gap-2">
+              <div class="w-8 h-px bg-neon"></div>
+              Dubai's Trusted Auto Experts
+            </div>
+            <h1 class="hero-h1 text-4xl md:text-5xl xl:text-6xl font-black text-white mb-6">
+              PRECISION<br/>
+              <span class="neon-text">CAR REPAIR</span><br/>
+              <span class="text-slate-400 text-3xl md:text-4xl xl:text-5xl">IN DUBAI</span>
+            </h1>
+            <p class="text-slate-400 text-lg leading-relaxed mb-8 max-w-lg font-inter">
+              White Planet Auto Repairing LLC — where experienced mechanics meet honest pricing. Serving Al Qusais and all of Dubai with genuine parts and expert care.
+            </p>
+
+            <!-- Stars -->
+            <div class="flex items-center gap-3 mb-8">
+              <div class="flex items-center gap-1">
+                <i class="fas fa-star text-yellow-400"></i>
+                <i class="fas fa-star text-yellow-400"></i>
+                <i class="fas fa-star text-yellow-400"></i>
+                <i class="fas fa-star text-yellow-400"></i>
+                <i class="fas fa-star-half-alt text-yellow-400"></i>
+              </div>
+              <span class="font-orbitron text-white font-bold text-xl">4.1</span>
+              <span class="text-steel text-sm">(75 Google Reviews)</span>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="#contact" class="cta-btn pulse-neon text-dark font-rajdhani font-bold text-base px-8 py-3.5 rounded-full flex items-center gap-2">
+                <i class="fas fa-wrench"></i> Book a Service
+              </a>
+              <a href="https://wa.me/9710506526168" target="_blank" rel="noopener"
+                 class="accent-btn text-white font-rajdhani font-bold text-base px-8 py-3.5 rounded-full flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> WhatsApp Us
+              </a>
+            </div>
+
+            <!-- Quick info -->
+            <div class="flex flex-wrap gap-6 mt-10 pt-8 border-t border-darkborder">
+              <div class="flex items-center gap-2 text-sm text-steel">
+                <i class="fas fa-map-marker-alt text-neon text-xs"></i>
+                Al Qusais Industrial Area 3
+              </div>
+              <div class="flex items-center gap-2 text-sm text-steel">
+                <i class="fas fa-phone text-neon text-xs"></i>
+                0506526168
+              </div>
+              <div class="flex items-center gap-2 text-sm text-steel">
+                <i class="fas fa-certificate text-neon text-xs"></i>
+                Genuine Parts
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual -->
+          <div class="hidden lg:flex items-center justify-center hero-float">
+            <div class="relative">
+              <div class="w-80 h-80 xl:w-96 xl:h-96 rounded-full overflow-hidden neon-border shadow-2xl">
+                <img src="https://picsum.photos/seed/carengine/600/600" alt="Expert car repair service Dubai" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/60 to-transparent rounded-full"></div>
+              </div>
+              <!-- Floating badges -->
+              <div class="absolute -top-4 -right-4 glass neon-border rounded-2xl px-4 py-3 text-center">
+                <div class="font-orbitron text-neon text-2xl font-bold">4.1★</div>
+                <div class="text-steel text-xs">Google Rating</div>
+              </div>
+              <div class="absolute -bottom-4 -left-4 glass neon-border rounded-2xl px-4 py-3 text-center">
+                <div class="font-orbitron text-accent text-2xl font-bold">75+</div>
+                <div class="text-steel text-xs">Reviews</div>
+              </div>
+              <!-- Decorative ring -->
+              <div class="absolute inset-0 rounded-full border-2 border-neon/20 scale-110 animate-pulse"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS BAR ===== -->
+    <section class="py-12 border-y border-darkborder relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-r from-neon/5 via-transparent to-accent/5"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div class="scroll-hidden">
+            <div class="stat-num text-4xl md:text-5xl font-black">4.1</div>
+            <div class="text-steel text-sm mt-1 font-rajdhani uppercase tracking-widest">Google Rating</div>
+          </div>
+          <div class="scroll-hidden delay-100">
+            <div class="stat-num text-4xl md:text-5xl font-black">75+</div>
+            <div class="text-steel text-sm mt-1 font-rajdhani uppercase tracking-widest">Happy Reviews</div>
+          </div>
+          <div class="scroll-hidden delay-200">
+            <div class="stat-num text-4xl md:text-5xl font-black">All</div>
+            <div class="text-steel text-sm mt-1 font-rajdhani uppercase tracking-widest">Car Brands</div>
+          </div>
+          <div class="scroll-hidden delay-300">
+            <div class="stat-num text-4xl md:text-5xl font-black">6</div>
+            <div class="text-steel text-sm mt-1 font-rajdhani uppercase tracking-widest">Days a Week</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="text-center mb-16 scroll-hidden">
+          <div class="section-label mb-3 flex items-center justify-center gap-2">
+            <div class="w-8 h-px bg-neon"></div> Our Services <div class="w-8 h-px bg-neon"></div>
+          </div>
+          <h2 class="font-orbitron text-3xl md:text-4xl font-black text-white">
+            EXPERT AUTO <span class="neon-text">SOLUTIONS</span>
+          </h2>
+          <p class="text-steel mt-4 max-w-2xl mx-auto font-inter">From engine diagnostics to AC repair, our certified mechanics handle it all with precision and care using only genuine parts.</p>
+          <div class="neon-divider w-32 mx-auto mt-6"></div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-cog"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">Engine Diagnostics & Repair</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Advanced OBD-II scanning and full engine repair. We diagnose accurately so you never pay for unnecessary work.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden delay-100 group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-snowflake"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">AC Service & Repair</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Full air conditioning diagnostics, refrigerant recharge, compressor replacement, and cooling system restoration for the Dubai heat.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden delay-200 group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-car-crash"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">Suspension & Steering</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Shock absorbers, struts, steering linkage, wheel alignment — keeping your ride smooth and safe on every road.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden delay-300 group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-sliders-h"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">Gearbox & Transmission</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Manual and automatic gearbox repairs for all makes. We tackle complex gear issues that other garages shy away from.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden delay-400 group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-oil-can"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">Oil Change & Maintenance</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Scheduled servicing with genuine filters and OEM-grade oils. Protect your engine's longevity with routine care.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+          <article class="service-card rounded-2xl p-6 scroll-hidden delay-500 group cursor-pointer">
+            <div class="service-icon text-3xl text-steel mb-4 transition-all duration-300">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3 class="font-rajdhani font-bold text-xl text-white mb-2">Electrical & Battery</h3>
+            <p class="text-steel text-sm leading-relaxed font-inter">Electrical fault diagnosis, alternator testing, battery replacement, and full wiring system repairs for all vehicle types.</p>
+            <div class="mt-4 text-neon text-xs font-rajdhani font-semibold tracking-widest uppercase flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all duration-300">
+              Learn More <i class="fas fa-arrow-right text-xs"></i>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+          <div class="scroll-hidden flex items-center gap-3 glass rounded-xl px-4 py-3 neon-border">
+            <i class="fas fa-shield-alt text-neon"></i>
+            <span class="text-sm font-rajdhani font-semibold text-white">Genuine Parts</span>
+          </div>
+          <div class="scroll-hidden delay-100 flex items-center gap-3 glass rounded-xl px-4 py-3 neon-border">
+            <i class="fas fa-user-tie text-neon"></i>
+            <span class="text-sm font-rajdhani font-semibold text-white">Expert Mechanics</span>
+          </div>
+          <div class="scroll-hidden delay-200 flex items-center gap-3 glass rounded-xl px-4 py-3 neon-border">
+            <i class="fas fa-tag text-neon"></i>
+            <span class="text-sm font-rajdhani font-semibold text-white">Fair Pricing</span>
+          </div>
+          <div class="scroll-hidden delay-300 flex items-center gap-3 glass rounded-xl px-4 py-3 neon-border">
+            <i class="fas fa-clock text-neon"></i>
+            <span class="text-sm font-rajdhani font-semibold text-white">Quick Turnaround</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS SECTION ===== -->
+    <section id="reviews" class="py-24 relative bg-gradient-to-b from-transparent via-slate-900/20 to-transparent">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="text-center mb-16 scroll-hidden">
+          <div class="section-label mb-3 flex items-center justify-center gap-2">
+            <div class="w-8 h-px bg-accent"></div> What Clients Say <div class="w-8 h-px bg-accent"></div>
+          </div>
+          <h2 class="font-orbitron text-3xl md:text-4xl font-black text-white">
+            REAL <span style="color: var(--accent);">REVIEWS</span> FROM<br/>REAL CUSTOMERS
+          </h2>
+          <div class="flex items-center justify-center gap-3 mt-6">
+            <div class="flex gap-1">
+              <i class="fas fa-star text-yellow-400 text-xl"></i>
+              <i class="fas fa-star text-yellow-400 text-xl"></i>
+              <i class="fas fa-star text-yellow-400 text-xl"></i>
+              <i class="fas fa-star text-yellow-400 text-xl"></i>
+              <i class="fas fa-star-half-alt text-yellow-400 text-xl"></i>
+            </div>
+            <span class="font-orbitron text-white text-2xl font-bold">4.1</span>
+            <span class="text-steel text-sm">&nbsp;75 Reviews on Google Maps</span>
+          </div>
+          <div class="neon-divider w-32 mx-auto mt-6" style="background: linear-gradient(90deg, transparent, var(--accent), transparent);"></div>
+        </div>
+
+        <!-- Rating Bar -->
+        <div class="max-w-sm mx-auto mb-14 scroll-hidden glass rounded-2xl p-6 neon-border">
+          <h3 class="text-white font-rajdhani font-bold text-center mb-4 uppercase tracking-widest text-sm">Rating Breakdown</h3>
+          <div class="space-y-2">
+            <div class="flex items-center gap-3">
+              <span class="text-yellow-400 text-xs w-8">5★</span>
+              <div class="flex-1 bg-darkborder rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:50%"></div></div>
+              <span class="text-steel text-xs w-8 text-right">50%</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-yellow-400 text-xs w-8">4★</span>
+              <div class="flex-1 bg-darkborder rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:25%"></div></div>
+              <span class="text-steel text-xs w-8 text-right">25%</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-yellow-400 text-xs w-8">3★</span>
+              <div class="flex-1 bg-darkborder rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:10%"></div></div>
+              <span class="text-steel text-xs w-8 text-right">10%</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-yellow-400 text-xs w-8">2★</span>
+              <div class="flex-1 bg-darkborder rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:8%"></div></div>
+              <span class="text-steel text-xs w-8 text-right">8%</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-yellow-400 text-xs w-8">1★</span>
+              <div class="flex-1 bg-darkborder rounded-full h-2"><div class="bg-yellow-400 h-2 rounded-full" style="width:7%"></div></div>
+              <span class="text-steel text-xs w-8 text-right">7%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review Cards -->
+        <div class="grid md:grid-cols-3 gap-6">
+
+          <article class="review-card rounded-2xl p-6 scroll-hidden">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">R</div>
+              <div>
+                <div class="text-white font-rajdhani font-bold">Roopa</div>
+                <div class="text-steel text-xs">9 months ago</div>
+              </div>
+              <div class="ml-auto flex gap-0.5">
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+              </div>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed font-inter">"I have a Jetour X70 and had a gear issue. The official service centre quoted very high and had long wait times. A friend recommended White Planet — they handled it efficiently at a fraction of the cost with clear answers."</p>
+            <div class="mt-3 flex items-center gap-2">
+              <i class="fab fa-google text-[#4285F4] text-xs"></i>
+              <span class="text-steel text-xs">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card rounded-2xl p-6 scroll-hidden delay-200">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center text-white font-bold text-sm">D</div>
+              <div>
+                <div class="text-white font-rajdhani font-bold">Dhavla Kumar</div>
+                <div class="text-steel text-xs">10 months ago · Local Guide</div>
+              </div>
+              <div class="ml-auto flex gap-0.5">
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+              </div>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed font-inter">"Had an issue with my Nissan Sunny's AC and suspension. Checked 2 other garages, but after meeting Kumar uncle at White Planet, I didn't need to think twice. Honest, skilled, and genuinely caring team."</p>
+            <div class="mt-3 flex items-center gap-2">
+              <i class="fab fa-google text-[#4285F4] text-xs"></i>
+              <span class="text-steel text-xs">Google Review</span>
+            </div>
+          </article>
+
+          <article class="review-card rounded-2xl p-6 scroll-hidden delay-400">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center text-white font-bold text-sm">S</div>
+              <div>
+                <div class="text-white font-rajdhani font-bold">Sajan Antony</div>
+                <div class="text-steel text-xs">10 months ago</div>
+              </div>
+              <div class="ml-auto flex gap-0.5">
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                <i class="fas fa-star text-yellow-400 text-xs"></i>
+              </div>
+            </div>
+            <p class="text-slate-400 text-sm leading-relaxed font-inter">"Really impressed with the service and time management. They have well experienced mechanics who can diagnose and fix the issue quickly. Special mention to Mr. Gokul who was friendly and provided a very positive experience."</p>
+            <div class="mt-3 flex items-center gap-2">
+              <i class="fab fa-google text-[#4285F4] text-xs"></i>
+              <span class="text-steel text-xs">Google Review</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="text-center mt-10 scroll-hidden">
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 glass neon-border text-neon font-rajdhani font-bold text-sm px-6 py-3 rounded-full hover:bg-neon/10 transition-all duration-300">
+            <i class="fab fa-google"></i> View All 75 Reviews on Google
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="py-24 relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-blue-950/20 to-transparent"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+          <!-- Left Image -->
+          <div class="scroll-hidden-left relative">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+              <img src="https://picsum.photos/seed/mechanic2024/800/600" alt="Expert mechanics at White Planet Auto Repairing Dubai" class="w-full object-cover h-96 lg:h-auto" />
+              <div class="absolute inset-0 bg-gradient-to-tr from-dark/70 via-transparent to-neon/10"></div>
+              <div class="absolute bottom-6 left-6 glass rounded-2xl px-5 py-4 neon-border">
+                <div class="font-orbitron text-neon text-2xl font-bold">Dubai</div>
+                <div class="text-steel text-xs">Al Qusais Industrial Area 3</div>
+              </div>
+            </div>
+            <!-- Decorative element -->
+            <div class="absolute -top-4 -left-4 w-20 h-20 border-t-2 border-l-2 border-neon/40 rounded-tl-3xl"></div>
+            <div class="absolute -bottom-4 -right-4 w-20 h-20 border-b-2 border-r-2 border-accent/40 rounded-br-3xl"></div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="scroll-hidden-right">
+            <div class="section-label mb-3 flex items-center gap-2">
+              <div class="w-8 h-px bg-neon"></div> About White Planet
+            </div>
+            <h2 class="font-orbitron text-3xl md:text-4xl font-black text-white mb-6">
+              YOUR CAR DESERVES<br/><span class="neon-text">THE BEST CARE</span>
+            </h2>
+            <p class="text-slate-400 leading-relaxed mb-6 font-inter">
+              Located in the heart of Al Qusais Industrial Area 3, White Planet Auto Repairing LLC is Dubai's go-to destination for expert car repair and maintenance. We combine technical expertise with transparent pricing to give you peace of mind.
+            </p>
+            <p class="text-slate-400 leading-relaxed mb-8 font-inter">
+              Our team of experienced mechanics has handled everything from complex gearbox issues on Jetour SUVs to AC systems and suspension repairs on every major brand. We believe in diagnosing right the first time, using genuine parts, and delivering fair, honest quotes.
+            </p>
+
+            <div class="grid grid-cols-2 gap-4 mb-8">
+              <div class="glass rounded-xl p-4 neon-border text-center">
+                <i class="fas fa-check-circle text-neon text-2xl mb-2"></i>
+                <div class="text-white font-rajdhani font-bold text-sm">Experienced Team</div>
+              </div>
+              <div class="glass rounded-xl p-4 neon-border text-center">
+                <i class="fas fa-tools text-neon text-2xl mb-2"></i>
+                <div class="text-white font-rajdhani font-bold text-sm">All Car Makes</div>
+              </div>
+              <div class="glass rounded-xl p-4 neon-border text-center">
+                <i class="fas fa-certificate text-neon text-2xl mb-2"></i>
+                <div class="text-white font-rajdhani font-bold text-sm">Genuine Parts</div>
+              </div>
+              <div class="glass rounded-xl p-4 neon-border text-center">
+                <i class="fas fa-hand-holding-usd text-neon text-2xl mb-2"></i>
+                <div class="text-white font-rajdhani font-bold text-sm">Fair Pricing</div>
+              </div>
+            </div>
+
+            <a href="tel:0506526168" class="inline-flex items-center gap-3 cta-btn text-dark font-rajdhani font-bold text-base px-8 py-3.5 rounded-full">
+              <i class="fas fa-phone"></i> Call 0506526168
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="py-24 relative">
+      <div class="absolute inset-0 grid-overlay opacity-40"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+
+        <!-- Section Header -->
+        <div class="text-center mb-16 scroll-hidden">
+          <div class="section-label mb-3 flex items-center justify-center gap-2">
+            <div class="w-8 h-px bg-neon"></div> Get In Touch <div class="w-8 h-px bg-neon"></div>
+          </div>
+          <h2 class="font-orbitron text-3xl md:text-4xl font-black text-white">
+            BOOK YOUR <span class="neon-text">SERVICE</span> TODAY
+          </h2>
+          <p class="text-steel mt-4 font-inter">Send us a message directly on WhatsApp — we'll get back to you instantly.</p>
+          <div class="neon-divider w-32 mx-auto mt-6"></div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+
+          <!-- WhatsApp Form -->
+          <div class="scroll-hidden-left">
+            <div class="glass rounded-3xl p-8 neon-border">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center">
+                  <i class="fab fa-whatsapp text-white text-lg"></i>
+                </div>
+                <div>
+                  <h3 class="font-rajdhani font-bold text-white text-lg">Direct WhatsApp Booking</h3>
+                  <p class="text-steel text-xs">Instant response guaranteed</p>
+                </div>
+              </div>
+
+              <form id="wa-form" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                <div>
+                  <label class="block text-steel text-xs font-rajdhani uppercase tracking-widest mb-1.5">Your Name</label>
+                  <input type="text" id="wa-name" placeholder="e.g. Ahmed Al Mansouri" required
+                    class="form-input w-full rounded-xl px-4 py-3 text-sm placeholder-slate-600 focus:ring-0" />
+                </div>
+                <div>
+                  <label class="block text-steel text-xs font-rajdhani uppercase tracking-widest mb-1.5">Service Needed</label>
+                  <select id="wa-service" required class="form-input w-full rounded-xl px-4 py-3 text-sm">
+                    <option value="" disabled selected class="bg-darkcard">Select a service...</option>
+                    <option value="Engine Diagnostics & Repair" class="bg-darkcard">Engine Diagnostics & Repair</option>
+                    <option value="AC Service & Repair" class="bg-darkcard">AC Service & Repair</option>
+                    <option value="Suspension & Steering" class="bg-darkcard">Suspension & Steering</option>
+                    <option value="Gearbox & Transmission" class="bg-darkcard">Gearbox & Transmission</option>
+                    <option value="Oil Change & Maintenance" class="bg-darkcard">Oil Change & Maintenance</option>
+                    <option value="Electrical & Battery" class="bg-darkcard">Electrical & Battery</option>
+                    <option value="Other Service" class="bg-darkcard">Other Service</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-steel text-xs font-rajdhani uppercase tracking-widest mb-1.5">Message / Car Details</label>
+                  <textarea id="wa-message" rows="4" placeholder="e.g. 2020 Toyota Camry, AC not cooling properly..." required
+                    class="form-input w-full rounded-xl px-4 py-3 text-sm placeholder-slate-600 resize-none focus:ring-0"></textarea>
+                </div>
+                <button type="submit" class="w-full flex items-center justify-center gap-3 bg-green-500 hover:bg-green-400 text-white font-rajdhani font-bold text-base px-6 py-4 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl shadow-green-500/30">
+                  <i class="fab fa-whatsapp text-xl"></i> Send via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Info + Hours -->
+          <div class="scroll-hidden-right space-y-6">
+
+            <!-- Contact Info -->
+            <div class="glass rounded-3xl p-6 neon-border">
+              <h3 class="font-rajdhani font-bold text-white text-lg mb-5 uppercase tracking-widest">Contact Details</h3>
+              <div class="space-y-4">
+                <a href="tel:0506526168" class="flex items-center gap-4 group">
+                  <div class="w-10 h-10 rounded-xl bg-neon/10 border border-neon/20 flex items-center justify-center group-hover:bg-neon/20 transition-all">
+                    <i class="fas fa-phone text-neon text-sm"></i>
+                  </div>
+                  <div>
+                    <div class="text-steel text-xs">Phone / WhatsApp</div>
+                    <div class="text-white font-rajdhani font-bold">0506526168</div>
+                  </div>
+                </a>
+                <div class="flex items-center gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-neon/10 border border-neon/20 flex items-center justify-center">
+                    <i class="fas fa-map-marker-alt text-neon text-sm"></i>
+                  </div>
+                  <div>
+                    <div class="text-steel text-xs">Address</div>
+                    <div class="text-white font-rajdhani font-bold">Amman St., Al Qusais Industrial Area 3</div>
+                    <div class="text-steel text-xs">Mail Box: 48165, Dubai, UAE</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="glass rounded-3xl p-6 neon-border">
+              <div class="flex items-center justify-between mb-5">
+                <h3 class="font-rajdhani font-bold text-white text-lg uppercase tracking-widest">Opening Hours</h3>
+                <div id="status-badge-contact" class="flex items-center gap-2">
+                  <span id="status-dot-contact" class="w-2.5 h-2.5 rounded-full bg-gray-500 status-dot"></span>
+                  <span id="status-text-contact" class="text-xs font-rajdhani font-semibold uppercase tracking-wider text-steel">...</span>
+                </div>
+              </div>
+              <div class="space-y-1">
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Monday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Tuesday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Wednesday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Thursday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Friday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg border-b border-darkborder/50">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Saturday</span>
+                  <span class="text-sm text-neon font-inter">8:00 AM – 1:00 PM · 3:00 – 8:00 PM</span>
+                </div>
+                <div class="hour-row flex justify-between py-2.5 px-2 rounded-lg">
+                  <span class="text-sm font-rajdhani font-semibold text-white">Sunday</span>
+                  <span class="text-sm text-red-400 font-inter">Closed</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="map-placeholder rounded-3xl overflow-hidden h-40">
+              <div class="map-grid w-full h-full relative flex items-center justify-center">
+                <div class="absolute inset-0 bg-gradient-to-br from-neon/5 to-transparent"></div>
+                <a href="https://maps.google.com/?q=White+Planet+Auto+Repairing+LLC+Al+Qusais+Dubai" target="_blank" rel="noopener"
+                   class="relative flex flex-col items-center gap-2 text-center hover:scale-105 transition-transform duration-300">
+                  <div class="relative">
+                    <i class="fas fa-map-pin text-4xl" style="color: var(--neon);"></i>
+                    <div class="absolute -top-1 -right-1 w-3 h-3 bg-neon rounded-full ping-slow opacity-75"></div>
+                  </div>
+                  <div class="text-white font-rajdhani font-bold text-sm">Al Qusais Industrial Area 3</div>
+                  <div class="text-steel text-xs">Amman St., Dubai · 79XP+7C</div>
+                  <div class="text-neon text-xs font-rajdhani font-semibold mt-1 flex items-center gap-1">
+                    <i class="fas fa-external-link-alt text-xs"></i> Open in Google Maps
+                  </div>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <div style="text-align: center; padding: 2rem; background-color: #0f172a; color: #fff; margin-top: 4rem;">
+    <p style="margin: 0; font-size: 14px; opacity: 0.9;">&copy; 2026 White Planet Auto Repairing LLC. All Rights Reserved.</p>
+    <p style="margin-top: 5px; font-size: 12px; opacity: 0.5;">Powered by ZAQ Technologies</p>
+  </div>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // ---- MOBILE MENU ----
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const hamburgerIcon = document.getElementById('hamburger-icon');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      hamburgerIcon.classList.toggle('fa-bars');
+      hamburgerIcon.classList.toggle('fa-times');
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      hamburgerIcon.classList.add('fa-bars');
+      hamburgerIcon.classList.remove('fa-times');
+    }
+
+    // ---- BUSINESS HOURS ENGINE ----
+    const businessHours = {
+      // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+      0: null, // Closed Sunday
+      1: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+      2: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+      3: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+      4: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+      5: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+      6: [{ open: 8, close: 13 }, { open: 15, close: 20 }],
+    };
+
+    function checkBusinessStatus() {
+      const now = new Date();
+      const day = now.getDay();
+      const hour = now.getHours();
+      const minute = now.getMinutes();
+      const currentDecimal = hour + minute / 60;
+
+      const todaySlots = businessHours[day];
+      let isOpen = false;
+
+      if (todaySlots) {
+        for (const slot of todaySlots) {
+          if (currentDecimal >= slot.open && currentDecimal < slot.close) {
+            isOpen = true;
+            break;
+          }
+        }
+      }
+
+      const dotIds = ['status-dot', 'status-dot-mobile', 'status-dot-contact'];
+      const textIds = ['status-text', 'status-text-mobile', 'status-text-contact'];
+
+      dotIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.classList.remove('bg-green-400', 'bg-red-500', 'bg-gray-500');
+          el.classList.add(isOpen ? 'bg-green-400' : 'bg-red-500');
+        }
+      });
+
+      textIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.textContent = isOpen ? 'Open Now' : 'Closed';
+          el.classList.remove('text-green-400', 'text-red-400', 'text-steel');
+          el.classList.add(isOpen ? 'text-green-400' : 'text-red-400');
+        }
+      });
+    }
+
+    checkBusinessStatus();
+    setInterval(checkBusinessStatus, 60000);
+
+    // ---- WHATSAPP FORM ----
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('wa-name').value.trim();
+      const service = document.getElementById('wa-service').value;
+      const message = document.getElementById('wa-message').value.trim();
+      const phone = '9710506526168';
+
+      const text = `Hello White Planet Auto Repairing LLC! 👋\n\n` +
+        `My name is *${name}*.\n` +
+        `I need help with: *${service}*\n\n` +
+        `Details: ${message}\n\n` +
+        `Please let me know the availability and pricing. Thank you!`;
+
+      const encoded = encodeURIComponent(text);
+      window.open(`https://wa.me/${phone}?text=${encoded}`, '_blank');
+    }
+
+    // ---- INTERSECTION OBSERVER (SCROLL ANIMATIONS) ----
+    const scrollElements = document.querySelectorAll(
+      '.scroll-hidden, .scroll-hidden-left, .scroll-hidden-right'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    scrollElements.forEach(el => observer.observe(el));
+
+    // ---- NAV SCROLL EFFECT ----
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.style.boxShadow = '0 4px 30px rgba(0, 229, 255, 0.08)';
+      } else {
+        header.style.boxShadow = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
